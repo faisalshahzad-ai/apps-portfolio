@@ -33,8 +33,6 @@ Sample mobile app projects by **Faisal Shahzad Naeem**. Each project has its own
 <img width="1919" height="968" alt="App screenshot" src="https://github.com/user-attachments/assets/50111ba6-9aac-4c20-9ce3-1909fbc743fa" />
 <img width="1920" height="964" alt="App screenshot" src="https://github.com/user-attachments/assets/0f1c4edd-ea0c-4b0f-b1b6-09da249aab1c" />
 
-![WingStation app](04-wingstation-fast-food-takeaway-app/screenshot.png)
-![BiteCraft Express cart screen](01-bitecraft-express-food-delivery-app/screenshot.png)
 
 
 ### 05 - VerveFitness Fitness & Gym Booking App
