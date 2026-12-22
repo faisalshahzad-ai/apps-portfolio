@@ -36,12 +36,9 @@ Sample mobile app projects by **Faisal Shahzad Naeem**. Each project has its own
 
 
 ### 05 - VerveFitness Fitness & Gym Booking App
-<img width="1920" height="1000" alt="01 Splash" src="PASTE_LINK_01" />
 <img width="2200" height="2000" alt="01-verve-splash" src="https://github.com/user-attachments/assets/35077bff-5ec5-4e97-a41e-1d5f7ceb6617" />
 <img width="2200" height="2000" alt="02-verve-onboarding-role" src="https://github.com/user-attachments/assets/614a6be6-eeb0-4a68-a379-d8261dd5221d" />
-<img width="1920" height="1000" alt="03 Onboarding Preferences" src="PASTE_LINK_03" />
 
 
 ### 06 - PulseDoctor Doctor Appointment App
-<img width="2200" height="2000" alt="01-pulsedoctor-splash" src="PASTE_LINK_01" />
 <img width="2200" height="2000" alt="01-pulsedoctor-splash" src="https://github.com/user-attachments/assets/1965ee4a-2c1c-440b-b4cc-0b902e73ad4a" />
